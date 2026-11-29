@@ -1,0 +1,75 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Foll smart Fulda",
+        "description": "Data comes from the unofficial dashboard API of verwaltung.foll-smart.de. Choose which categories to load.",
+        "data": {
+          "categories": "Categories"
+        }
+      }
+    },
+    "error": {
+      "no_categories": "Select at least one category"
+    },
+    "abort": {
+      "single_instance_allowed": "Only a single instance is allowed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "categories": "Categories"
+        }
+      }
+    },
+    "error": {
+      "no_categories": "Select at least one category"
+    }
+  },
+  "selector": {
+    "categories": {
+      "options": {
+        "waste": "Waste management",
+        "temperature": "Temperature",
+        "green_area": "Green areas (soil moisture)",
+        "parking": "Parking"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": {
+        "name": "Temperature"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "soil_moisture": {
+        "name": "Soil moisture"
+      },
+      "rain_today": {
+        "name": "Rain today"
+      },
+      "rain_probability": {
+        "name": "Rain probability today"
+      },
+      "free": {
+        "name": "Free spaces"
+      },
+      "occupied": {
+        "name": "Occupied spaces"
+      },
+      "capacity": {
+        "name": "Capacity"
+      },
+      "occupancy": {
+        "name": "Occupancy"
+      },
+      "fill_level": {
+        "name": "Fill level {container}"
+      }
+    }
+  }
+}

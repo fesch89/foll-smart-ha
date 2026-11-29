@@ -1,0 +1,75 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Foll smart Fulda",
+        "description": "Die Daten stammen von der inoffiziellen Dashboard-API von verwaltung.foll-smart.de. Wähle die Kategorien, die geladen werden sollen.",
+        "data": {
+          "categories": "Kategorien"
+        }
+      }
+    },
+    "error": {
+      "no_categories": "Wähle mindestens eine Kategorie"
+    },
+    "abort": {
+      "single_instance_allowed": "Nur eine Instanz ist erlaubt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "categories": "Kategorien"
+        }
+      }
+    },
+    "error": {
+      "no_categories": "Wähle mindestens eine Kategorie"
+    }
+  },
+  "selector": {
+    "categories": {
+      "options": {
+        "waste": "Abfallwirtschaft",
+        "temperature": "Temperatur",
+        "green_area": "Grünflächen (Bodenfeuchte)",
+        "parking": "Parken"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": {
+        "name": "Temperatur"
+      },
+      "humidity": {
+        "name": "Luftfeuchtigkeit"
+      },
+      "soil_moisture": {
+        "name": "Bodenfeuchte"
+      },
+      "rain_today": {
+        "name": "Regen heute"
+      },
+      "rain_probability": {
+        "name": "Regenwahrscheinlichkeit heute"
+      },
+      "free": {
+        "name": "Freie Plätze"
+      },
+      "occupied": {
+        "name": "Belegte Plätze"
+      },
+      "capacity": {
+        "name": "Kapazität"
+      },
+      "occupancy": {
+        "name": "Auslastung"
+      },
+      "fill_level": {
+        "name": "Füllstand {container}"
+      }
+    }
+  }
+}

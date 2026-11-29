@@ -1,0 +1,13 @@
+{
+  "domain": "foll_smart",
+  "name": "Foll smart Fulda",
+  "codeowners": ["@fesch89"],
+  "config_flow": true,
+  "documentation": "https://github.com/fesch89/foll-smart-ha",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/fesch89/foll-smart-ha/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

@@ -1,0 +1,327 @@
+{
+  "usecase_abfall_braunglas_parkplatz_weimarer_straße": {
+    "data": {
+      "sensor_data": {
+        "eui-a84041951360302c": 34,
+        "eui-a84041c37e60302b": 24,
+        "eui-24e124329f468016": 79,
+        "eui-24e124329f468499": 83
+      }
+    },
+    "error": null
+  },
+  "usecase_abfall_parkplatz_ochsenwiese": {
+    "data": {
+      "sensor_data": {
+        "eui-a840412e6d60302d": 13,
+        "eui-a84041bade60302a": 22,
+        "eui-a84041cfbe603030": 36,
+        "eui-24e124329f460908": 79,
+        "eui-24e124329f460978": 79,
+        "eui-24e124329f466322": 76
+      }
+    },
+    "error": null
+  },
+  "usecase_temperatur_bahnhof": {
+    "data": {
+      "temperature": 1.7,
+      "humidity": 74
+    },
+    "error": null
+  },
+  "usecase_temperatur_kuenzeller_straße": {
+    "data": {
+      "temperature": 1.6,
+      "humidity": 76
+    },
+    "error": null
+  },
+  "usecase_temperatur_bushaltestelle_winfriedschule": {
+    "data": {
+      "temperature": 1.6,
+      "humidity": 74.5
+    },
+    "error": null
+  },
+  "usecase_temperatur_park_betriebshof": {
+    "data": {
+      "temperature": 1.6,
+      "humidity": 75.5
+    },
+    "error": null
+  },
+  "usecase_temperatur_krankenhaus": {
+    "data": {
+      "temperature": 1.2,
+      "humidity": 75.5
+    },
+    "error": null
+  },
+  "usecase_temperatur_mauer_florentor": {
+    "data": {
+      "temperature": 1.7,
+      "humidity": 75
+    },
+    "error": null
+  },
+  "usecase_temperatur_feuerwehrmuseum": {
+    "data": {
+      "temperature": 1.7,
+      "humidity": 74.5
+    },
+    "error": null
+  },
+  "usecase_temperatur_esperanto": {
+    "data": {
+      "temperature": 1.7,
+      "humidity": 75.5
+    },
+    "error": null
+  },
+  "usecase_temperatur_schlossgarten": {
+    "data": {
+      "temperature": 1.4,
+      "humidity": 77
+    },
+    "error": null
+  },
+  "usecase_gruenflaechenmanagement_schlossgarten_treppe_links": {
+    "data": {
+      "rainAmountToday": 0.04,
+      "soilMoisture": 90,
+      "rainProbabilityToday": 30
+    },
+    "error": null
+  },
+  "usecase_gruenflaechenmanagement_schlossgarten_treppe_rechts": {
+    "data": {
+      "rainAmountToday": 0.04,
+      "soilMoisture": 100,
+      "rainProbabilityToday": 30
+    },
+    "error": null
+  },
+  "usecase_gruenflaechenmanagement_frankfurter_straße": {
+    "data": {
+      "rainAmountToday": 0.04,
+      "soilMoisture": 95,
+      "rainProbabilityToday": 30
+    },
+    "error": null
+  },
+  "usecase_gruenflaechenmanagement_johannis_straße": {
+    "data": {
+      "rainAmountToday": 0.04,
+      "soilMoisture": 60,
+      "rainProbabilityToday": 30
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_kurfürstenstraße": {
+    "data": {
+      "totalSpaces": 52,
+      "curOccupied": 38,
+      "occupationPercentage": 73.07692307692308,
+      "trendWillIncrease": 0
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_kurfürstenstraßen_am_bahnhof": {
+    "data": {
+      "totalSpaces": 50,
+      "curOccupied": 28,
+      "occupationPercentage": 56,
+      "trendWillIncrease": -1
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_am_bahnhof": {
+    "data": {
+      "totalSpaces": 103,
+      "curOccupied": 58,
+      "occupationPercentage": 56.310679611650485,
+      "trendWillIncrease": -1
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_parkhaus_richthalle": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda Rosengarten Bereich P1 Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 296,
+      "short_term_capacity": 457,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "So",
+          "hour_open": 0,
+          "hour_closing": 0,
+          "minutes_open": 0,
+          "minutes_closing": 0
+        }
+      ],
+      "short_term_occupied_percentage": 65,
+      "shortTermFree": 161,
+      "shortTermFreePercentage": 35
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_parkhaus_ochsenwiese": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda Ochsenwiese Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 150,
+      "short_term_capacity": 219,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "So",
+          "hour_open": 0,
+          "hour_closing": 0,
+          "minutes_open": 0,
+          "minutes_closing": 0
+        }
+      ],
+      "short_term_occupied_percentage": 68,
+      "shortTermFree": 69,
+      "shortTermFreePercentage": 32
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_parkhaus_bahnhofsplatz": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda Bahnhofsplatz Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 25,
+      "short_term_capacity": 30,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "So",
+          "hour_open": 0,
+          "hour_closing": 0,
+          "minutes_open": 0,
+          "minutes_closing": 0
+        }
+      ],
+      "short_term_occupied_percentage": 83,
+      "shortTermFree": 5,
+      "shortTermFreePercentage": 17
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_parkhaus_ruprechtstrasse": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda Ruprechtstraße Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 39,
+      "short_term_capacity": 102,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "So",
+          "hour_open": 0,
+          "hour_closing": 0,
+          "minutes_open": 0,
+          "minutes_closing": 0
+        }
+      ],
+      "short_term_occupied_percentage": 38,
+      "shortTermFree": 63,
+      "shortTermFreePercentage": 62
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_city_parkhaus": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda City-Parkhaus Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 65,
+      "short_term_capacity": 206,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "Do",
+          "hour_open": 6,
+          "hour_closing": 21,
+          "minutes_open": 0,
+          "minutes_closing": 45
+        },
+        {
+          "weekday_start": "Fr",
+          "weekday_end": "Fr",
+          "hour_open": 6,
+          "hour_closing": 23,
+          "minutes_open": 0,
+          "minutes_closing": 45
+        },
+        {
+          "weekday_start": "Sa",
+          "weekday_end": "So",
+          "hour_open": 7,
+          "hour_closing": 23,
+          "minutes_open": 0,
+          "minutes_closing": 45
+        }
+      ],
+      "short_term_occupied_percentage": 32,
+      "shortTermFree": 141,
+      "shortTermFreePercentage": 68
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_parkhaus_rosengarten": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda Rosengarten Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 54,
+      "short_term_capacity": 280,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "So",
+          "hour_open": 0,
+          "hour_closing": 0,
+          "minutes_open": 0,
+          "minutes_closing": 0
+        }
+      ],
+      "short_term_occupied_percentage": 19,
+      "shortTermFree": 226,
+      "shortTermFreePercentage": 81
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_parkhaus_freibad_rosenau": {
+    "data": {
+      "facility_name": "DE - Fulda - Stadt Fulda PH Rosenau Counting LR",
+      "timestamp": "2026-11-29T13:39:57.771Z",
+      "short_term_occupied": 21,
+      "short_term_capacity": 122,
+      "opening_hours": [
+        {
+          "weekday_start": "Mo",
+          "weekday_end": "So",
+          "hour_open": 0,
+          "hour_closing": 0,
+          "minutes_open": 0,
+          "minutes_closing": 0
+        }
+      ],
+      "short_term_occupied_percentage": 17,
+      "shortTermFree": 101,
+      "shortTermFreePercentage": 83
+    },
+    "error": null
+  },
+  "usecase_parkmanagement_am_bahnhof_taxi_und_sonderstellflaechen": {
+    "data": {
+      "totalSpaces": 0,
+      "curOccupied": 0,
+      "occupationPercentage": null,
+      "trendWillIncrease": -1
+    },
+    "error": null
+  }
+}
