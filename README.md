@@ -69,3 +69,5 @@ Datenplattform: Urbane Datenplattform der KI-P GmbH. Quellen: [Stadt Fulda – P
 ## Rechtliches
 
 Nutzungsbedingungen, [Impressum](https://www.fulda.de/impressum) und [Datenschutz](https://www.fulda.de/datenschutz) der Stadt Fulda beachten. Das Intervall nicht verkürzen.
+
+Das Icon (`custom_components/foll_smart/brand/`, ab HA 2026.3 angezeigt) ist eine vereinfachte Darstellung des Fuldaer Stadtwappens. Die Nutzung des Wappens regelt die „Satzung zum Schutze des Stadtwappens der Stadt Fulda“. Vor einer Veröffentlichung, etwa im HACS-Standardkatalog, sollte die Stadt zustimmen. Sonst muss das Icon ersetzt werden.
