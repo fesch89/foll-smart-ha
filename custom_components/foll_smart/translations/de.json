@@ -34,7 +34,9 @@
         "waste": "Abfallwirtschaft",
         "temperature": "Temperatur",
         "green_area": "Grünflächen (Bodenfeuchte)",
-        "parking": "Parken"
+        "parking": "Parken",
+        "lighting": "Leuchtenmanagement",
+        "traffic": "Verkehr"
       }
     }
   },
@@ -69,6 +71,30 @@
       },
       "fill_level": {
         "name": "Füllstand {container}"
+      },
+      "light_fixtures": {
+        "name": "Leuchten gesamt"
+      },
+      "lights_online": {
+        "name": "Leuchten online"
+      },
+      "lights_offline": {
+        "name": "Leuchten offline"
+      },
+      "energy_savings": {
+        "name": "Energieeinsparung"
+      },
+      "co2_savings": {
+        "name": "CO₂-Einsparung"
+      },
+      "traffic_status": {
+        "name": "Verkehrslage",
+        "state": {
+          "free": "Frei",
+          "slow": "Zähfließend",
+          "jam": "Stau",
+          "unknown": "Unbekannt"
+        }
       }
     }
   }

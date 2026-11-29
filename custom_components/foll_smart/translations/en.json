@@ -34,7 +34,9 @@
         "waste": "Waste management",
         "temperature": "Temperature",
         "green_area": "Green areas (soil moisture)",
-        "parking": "Parking"
+        "parking": "Parking",
+        "lighting": "Street lighting",
+        "traffic": "Traffic"
       }
     }
   },
@@ -69,6 +71,30 @@
       },
       "fill_level": {
         "name": "Fill level {container}"
+      },
+      "light_fixtures": {
+        "name": "Light fixtures"
+      },
+      "lights_online": {
+        "name": "Lights online"
+      },
+      "lights_offline": {
+        "name": "Lights offline"
+      },
+      "energy_savings": {
+        "name": "Energy savings"
+      },
+      "co2_savings": {
+        "name": "CO₂ savings"
+      },
+      "traffic_status": {
+        "name": "Traffic status",
+        "state": {
+          "free": "Free flow",
+          "slow": "Slow",
+          "jam": "Jam",
+          "unknown": "Unknown"
+        }
       }
     }
   }

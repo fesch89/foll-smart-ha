@@ -12,10 +12,14 @@ Custom Integration (HACS), die Messwerte der Smart-City-Plattform der Stadt Fuld
 | Temperatur | 9 (Bahnhof, Krankenhaus, Schlossgarten, …) | Temperatur (°C), Luftfeuchtigkeit (%) |
 | Grünflächen | 4 (Schlossgarten Treppe links/rechts, Frankfurter Straße, Johannisstraße) | Bodenfeuchte (%), Regen heute (mm), Regenwahrscheinlichkeit heute (%) |
 | Parken | 4 Straßenbereiche, 7 Parkhäuser | Freie Plätze, Belegte Plätze, Kapazität, Auslastung (%) |
+| Leuchtenmanagement | 7 (Am Bahnhof, Pacelliallee, Leipziger Straße oben/unten, …) | Leuchten gesamt/online/offline, Energieeinsparung (kWh), CO₂-Einsparung (kg) |
+| Verkehr | 38 Messstellen je Richtung (MQ_TEU001 … MQ_TEU027) | Verkehrslage: frei, zähfließend, Stau, unbekannt |
 
 Jeder Standort ist ein eigenes Gerät. Koordinaten stehen als Attribute `latitude`/`longitude` zur Verfügung. Parkhäuser haben zusätzlich `facility_name`, `last_reported` und `opening_hours`.
 
-Leuchten- und Verkehrsmanagement sind noch nicht enthalten.
+Beim Verkehr ist ohne Login nur die Verkehrslage öffentlich. Geschwindigkeiten, Verkehrsstärke und die ILCS-Messstelle Maberzeller Straße verlangen eine Anmeldung und sind nicht enthalten.
+
+**Update von 0.1:** Neue Kategorien werden bei einer bestehenden Einrichtung nicht automatisch aktiviert. Aktiviere sie unter **Einstellungen → Geräte & Dienste → Foll smart Fulda → Konfigurieren**.
 
 ## Installation
 
@@ -49,6 +53,9 @@ Das Dashboard (Next.js) holt die Werte über `GET https://verwaltung.foll-smart.
 | `gruenflaechenmanagement` | `{"soilMoisture": 90, "rainAmountToday": 0.04, "rainProbabilityToday": 30}` |
 | `parkmanagement` | `{"totalSpaces": 103, "curOccupied": 58, "occupationPercentage": 56.3, "trendWillIncrease": -1}` |
 | `parkhausmanagement` | `{"shortTermFree": 162, "short_term_capacity": 457, "short_term_occupied": 295, "short_term_occupied_percentage": 65, "facility_name": "…", "timestamp": "…", "opening_hours": […]}` |
+| `leuchtenmanagement` | `{"total_light_fixtures": 116, "online": 115, "offline": 1, "energy_savings": 110849.9, "co2_savings": 38970.4}` (kWh, kg) |
+
+Verkehr hat keinen Endpunkt pro Standort. `GET /api/detail/verkehrsmanagement/teu/auslastung` liefert alle Messstellen auf einmal: `[{"device_id": "MQ_TEU001", "direction_id": "01", "los": 0}, …]` mit `los` 0 = frei, 1 = zähfließend, 3 = Stau, 5 = unbekannt. Die Widget-Endpunkte `verkehrsmanagement/teu|ilcs/…` und die übrigen Detail-Endpunkte antworten ohne Login mit `401`.
 
 Die Use-Case-IDs, Namen, Koordinaten und die Zuordnung Sensor-EUI → Containertyp (Braunglas, Papier, …) stehen als statischer Katalog im JavaScript-Bundle des Dashboards.
 

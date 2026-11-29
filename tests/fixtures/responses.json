@@ -323,5 +323,270 @@
       "trendWillIncrease": -1
     },
     "error": null
+  },
+  "usecase_leuchtenmanagement_leipziger_straße_oben": {
+    "data": {
+      "total_light_fixtures": 87,
+      "online": 86,
+      "offline": 1,
+      "energy_savings": 59486.19666832889,
+      "co2_savings": 20912.967300717704
+    },
+    "error": null
+  },
+  "usecase_leuchtenmanagement_leipziger_straße_unten": {
+    "data": {
+      "total_light_fixtures": 96,
+      "online": 95,
+      "offline": 1,
+      "energy_savings": 34336.99572166473,
+      "co2_savings": 12071.514215908452
+    },
+    "error": null
+  },
+  "usecase_leuchtenmanagement_haimbacher_straße": {
+    "data": {
+      "total_light_fixtures": 118,
+      "online": 118,
+      "offline": 0,
+      "energy_savings": 34529.18087500009,
+      "co2_savings": 12139.078828415031
+    },
+    "error": null
+  },
+  "usecase_leuchtenmanagement_martin_luther_platz": {
+    "data": {
+      "total_light_fixtures": 130,
+      "online": 130,
+      "offline": 0,
+      "energy_savings": 74288.97456027227,
+      "co2_savings": 26117.031896409317
+    },
+    "error": null
+  },
+  "usecase_leuchtenmanagement_am_bahnhof": {
+    "data": {
+      "total_light_fixtures": 116,
+      "online": 115,
+      "offline": 1,
+      "energy_savings": 110849.949424992,
+      "co2_savings": 38970.408219850186
+    },
+    "error": null
+  },
+  "usecase_leuchtenmanagement_pacelliallee": {
+    "data": {
+      "total_light_fixtures": 95,
+      "online": 91,
+      "offline": 4,
+      "energy_savings": 57347.47761721807,
+      "co2_savings": 20161.079231109183
+    },
+    "error": null
+  },
+  "usecase_leuchtenmanagement_petersberger_straße": {
+    "data": {
+      "total_light_fixtures": 46,
+      "online": 46,
+      "offline": 0,
+      "energy_savings": 36760.43033055182,
+      "co2_savings": 12923.496887008796
+    },
+    "error": null
+  },
+  "_traffic": {
+    "data": [
+      {
+        "device_id": "MQ_TEU001",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU002",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU003",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU004",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU005",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU005",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU006",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU007",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU007",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU008",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU008",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU009",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU010",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU011",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU012",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU012",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU013",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU013",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU014",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU014",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU015",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU015",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU016",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU016",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU017",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU018",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU019",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU020",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU021",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU021",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU022",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU022",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU023",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU023",
+        "direction_id": "02",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU024",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU025",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU026",
+        "direction_id": "01",
+        "los": 0
+      },
+      {
+        "device_id": "MQ_TEU027",
+        "direction_id": "01",
+        "los": 0
+      }
+    ],
+    "error": null
   }
 }

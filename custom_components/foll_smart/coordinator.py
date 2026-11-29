@@ -37,8 +37,29 @@ class FollSmartCoordinator(DataUpdateCoordinator[dict[str, dict[str, Any] | None
                 _LOGGER.debug("Fetching %s failed: %s", use_case["id"], err)
                 return None
 
+    async def _fetch_traffic(self, traffic: list[dict[str, Any]]) -> list[dict[str, Any] | None]:
+        """All TEU counters share one endpoint; map its rows back to the use cases."""
+        if not traffic:
+            return []
+        async with self._semaphore:
+            try:
+                rows = await self.client.async_get_traffic()
+            except FollSmartError as err:
+                _LOGGER.debug("Fetching traffic failed: %s", err)
+                return [None] * len(traffic)
+        los = {(r.get("device_id"), r.get("direction_id")): r.get("los") for r in rows}
+        return [
+            {"los": los[key]} if (key := (uc["device_id"], uc["direction_id"])) in los else None
+            for uc in traffic
+        ]
+
     async def _async_update_data(self) -> dict[str, dict[str, Any] | None]:
-        results = await asyncio.gather(*(self._fetch(uc) for uc in self.use_cases))
+        widgets = [uc for uc in self.use_cases if uc["category"] != "traffic"]
+        traffic = [uc for uc in self.use_cases if uc["category"] == "traffic"]
+        widget_results, traffic_results = await asyncio.gather(
+            asyncio.gather(*(self._fetch(uc) for uc in widgets)), self._fetch_traffic(traffic)
+        )
+        results = [*widget_results, *traffic_results]
         if self.use_cases and all(r is None for r in results):
             raise UpdateFailed("No Foll smart location could be fetched")
-        return {uc["id"]: r for uc, r in zip(self.use_cases, results, strict=True)}
+        return {uc["id"]: r for uc, r in zip([*widgets, *traffic], results, strict=True)}

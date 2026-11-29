@@ -23,9 +23,18 @@ CATEGORIES = {
     "Temperatur": "temperature",
     "Grünflächenmanagement": "green_area",
     "Parkmanagement": "parking",
+    "Leuchtenmanagement": "lighting",
+    "Verkehrsmanagement": "traffic",
 }
-# API path segment per category (parking is split by detectionType below)
-PATHS = {"waste": "abfall", "temperature": "temperature", "green_area": "gruenflaechenmanagement"}
+# API path segment per category (parking is split by detectionType below).
+# "traffic" is not a widget path: all TEU measuring points come from one shared endpoint.
+PATHS = {
+    "waste": "abfall",
+    "temperature": "temperature",
+    "green_area": "gruenflaechenmanagement",
+    "lighting": "leuchtenmanagement",
+    "traffic": "traffic",
+}
 
 
 def get(path: str) -> str:
@@ -86,9 +95,25 @@ def extract(js: str) -> tuple[list[dict], dict[str, str]]:
             lat, lon = float(m.group(1)), float(m.group(2))
         elif m := re.search(r"location:([\w$]+)[,}]", seg):
             lat, lon = named_locations.get(m.group(1), (None, None))
-        usecases.append(
-            {"id": uc_id, "category": category, "path": path, "name": name, "latitude": lat, "longitude": lon}
-        )
+        uc = {"id": uc_id, "category": category, "path": path, "name": name}
+        uc.update(latitude=lat, longitude=lon)
+        if category == "traffic":
+            # sensors:[tu] -> tu={id:"MQ_TEU005",type:"TEU",location:{lat,lon},direction_id:"02",...}
+            var = re.search(r"sensors:\[([\w$]+)\]", seg).group(1)
+            sensor = re.search(
+                r"[,;{]" + re.escape(var) + r'=\{id:"([^"]+)",type:"TEU",'
+                r'location:\{lat:([-\d.]+),lon:([-\d.]+)\},direction_id:"([^"]+)"',
+                js,
+            )
+            if not sensor:  # ILCS counters need a login; only public TEU points are supported
+                continue
+            uc.update(
+                latitude=float(sensor.group(2)),
+                longitude=float(sensor.group(3)),
+                device_id=sensor.group(1),
+                direction_id=sensor.group(4),
+            )
+        usecases.append(uc)
     return usecases, containers
 
 

@@ -13,7 +13,13 @@ from homeassistant.components.sensor import (
     SensorEntityDescription,
     SensorStateClass,
 )
-from homeassistant.const import PERCENTAGE, UnitOfPrecipitationDepth, UnitOfTemperature
+from homeassistant.const import (
+    PERCENTAGE,
+    UnitOfEnergy,
+    UnitOfMass,
+    UnitOfPrecipitationDepth,
+    UnitOfTemperature,
+)
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
@@ -21,7 +27,7 @@ from homeassistant.helpers.typing import StateType
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .catalog import CONTAINER_TYPES
-from .const import DOMAIN
+from .const import DOMAIN, TRAFFIC_STATES
 from .coordinator import FollSmartConfigEntry, FollSmartCoordinator
 
 PARALLEL_UPDATES = 0
@@ -32,6 +38,8 @@ MODELS = {
     "gruenflaechenmanagement": "Grünflächenmanagement",
     "parkmanagement": "Parkmanagement",
     "parkhausmanagement": "Parkhaus",
+    "leuchtenmanagement": "Leuchtenmanagement",
+    "traffic": "Verkehrsmanagement",
 }
 
 
@@ -109,6 +117,38 @@ DESCRIPTIONS: dict[str, tuple[FollSmartSensorDescription, ...]] = {
         _count("occupied", value_fn=lambda d: d.get("short_term_occupied")),
         _count("capacity", value_fn=lambda d: d.get("short_term_capacity")),
         _pct("occupancy", value_fn=lambda d: d.get("short_term_occupied_percentage")),
+    ),
+    "leuchtenmanagement": (
+        _count("light_fixtures", value_fn=lambda d: d.get("total_light_fixtures")),
+        _count("lights_online", value_fn=lambda d: d.get("online")),
+        _count("lights_offline", value_fn=lambda d: d.get("offline")),
+        FollSmartSensorDescription(
+            key="energy_savings",
+            translation_key="energy_savings",
+            device_class=SensorDeviceClass.ENERGY,
+            state_class=SensorStateClass.TOTAL_INCREASING,
+            native_unit_of_measurement=UnitOfEnergy.KILO_WATT_HOUR,
+            suggested_display_precision=0,
+            value_fn=lambda d: d.get("energy_savings"),
+        ),
+        FollSmartSensorDescription(
+            key="co2_savings",
+            translation_key="co2_savings",
+            device_class=SensorDeviceClass.WEIGHT,
+            state_class=SensorStateClass.TOTAL_INCREASING,
+            native_unit_of_measurement=UnitOfMass.KILOGRAMS,
+            suggested_display_precision=0,
+            value_fn=lambda d: d.get("co2_savings"),
+        ),
+    ),
+    "traffic": (
+        FollSmartSensorDescription(
+            key="traffic_status",
+            translation_key="traffic_status",
+            device_class=SensorDeviceClass.ENUM,
+            options=list(dict.fromkeys(TRAFFIC_STATES.values())),
+            value_fn=lambda d: TRAFFIC_STATES.get(d.get("los"), "unknown"),
+        ),
     ),
 }
 
