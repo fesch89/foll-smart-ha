@@ -40,6 +40,8 @@ uv pip install --python .venv/bin/python -r requirements_test.txt ruff
 
 Neue oder umbenannte Standorte: `python3 scripts/extract_catalog.py` liest den Standortkatalog aus dem Frontend-Bundle und schreibt `custom_components/foll_smart/catalog.py` neu.
 
+Icon: `custom_components/foll_smart/brand/icon.svg` zeigt den Fuldaer Dom als Material-Glyphe (ab HA 2026.3 angezeigt). Nach Änderungen am SVG erzeugt `uv run --no-project --with resvg-py python scripts/render_brand.py` die PNGs für hellen und dunklen Modus neu.
+
 ## Hintergrund: die Dashboard-API
 
 Recherche vom 29.11.2026. Eine offizielle API oder ein Open-Data-Angebot gibt es weiterhin nicht. Eine Anfrage an die Stadt Fulda (`follsmart@fulda.de`) ist offen.
@@ -69,5 +71,3 @@ Datenplattform: Urbane Datenplattform der KI-P GmbH. Quellen: [Stadt Fulda – P
 ## Rechtliches
 
 Nutzungsbedingungen, [Impressum](https://www.fulda.de/impressum) und [Datenschutz](https://www.fulda.de/datenschutz) der Stadt Fulda beachten. Das Intervall nicht verkürzen.
-
-Das Icon (`custom_components/foll_smart/brand/`, ab HA 2026.3 angezeigt) ist eine vereinfachte Darstellung des Fuldaer Stadtwappens. Die Nutzung des Wappens regelt die „Satzung zum Schutze des Stadtwappens der Stadt Fulda“. Vor einer Veröffentlichung, etwa im HACS-Standardkatalog, sollte die Stadt zustimmen. Sonst muss das Icon ersetzt werden.
